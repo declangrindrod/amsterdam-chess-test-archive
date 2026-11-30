@@ -1,0 +1,19 @@
+item,position_code,fen,probe_square,correct_answer,correct_answer_code,p_correct_1998,original_image,hd_image,original_image_source
+1,016nr,6k1/6pp/3pp3/B1p1b3/P1P3P1/3P1K1P/5R2/3r4,d7,Empty,empty,.58,subtests/5_recall/original/R01_016nr.png,subtests/5_recall/hd/R01_016nr_position.svg,cropped from composite recall figure
+2,016lfnr,3q4/3p1p2/5P2/1p5b/N1P2k2/2R4B/P4P1K/8,h3,White bishop,wb,.30,subtests/5_recall/original/R02_016lfnr.png,subtests/5_recall/hd/R02_016lfnr_position.svg,cropped from composite recall figure
+3,cent2,8/8/p7/P2P2k1/3K1p1p/7P/8/8,d6,Empty,empty,.74,subtests/5_recall/original/R03_cent2.png,subtests/5_recall/hd/R03_cent2_position.svg,cropped from composite recall figure
+4,r11,1PP4p/6p1/4k3/8/8/4P3/R7/p5rK,g7,Black pawn,bp,.55,subtests/5_recall/original/R04_r11.png,subtests/5_recall/hd/R04_r11_position.svg,cropped from composite recall figure
+5,016lfr,3qb1k1/p4r2/R1p5/6p1/4n3/5N2/PK3P2/B5Q1,e8,Black bishop,bb,.28,subtests/5_recall/original/R05_016lfr.png,subtests/5_recall/hd/R05_016lfr_position.svg,cropped from composite recall figure
+6,1724nr,1r4k1/3q1ppp/2pp1bb1/p3pN2/P3PPP1/3PB2P/2P5/3QR1K1,h3,White pawn,wp,.75,subtests/5_recall/original/R06_1724nr.png,subtests/5_recall/hd/R06_1724nr_position.svg,cropped from composite recall figure
+7,gr15,2r4k/pr2p1bp/2n1N1p1/2pp4/2N2P2/2P2R2/PP1P2PP/1R4K1,c8,Black rook,br,.69,subtests/5_recall/original/R07_gr15.png,subtests/5_recall/hd/R07_gr15_position.svg,cropped from composite recall figure
+8,r21,2P3kp/8/8/8/3K2pp/7P/4P3/8,h3,White pawn,wp,.78,subtests/5_recall/original/R08_r21.png,subtests/5_recall/hd/R08_r21_position.svg,cropped from composite recall figure
+9,r31,1ppp2pk/QB5N/1Pr2PK1/3pq3/3R4/P1P5/P4bp1/1P1b1Pp1,g6,White king,wk,.16,subtests/5_recall/original/R09_r31.png,subtests/5_recall/hd/R09_r31_position.svg,cropped from composite recall figure
+10,1724r,r1b3k1/pp3ppp/1b2p3/4N2q/2P5/3QP3/PB3PPP/1R4K1,c4,White pawn,wp,.43,subtests/5_recall/original/R10_1724r.png,subtests/5_recall/hd/R10_1724r_position.svg,cropped from composite recall figure
+11,1724lf,1rb1r3/6bp/pp2kp2/7p/7P/2PN1PP1/P3P3/1R2KB1R,b1,White rook,wr,.68,subtests/5_recall/original/R11_1724lf.png,subtests/5_recall/hd/R11_1724lf_position.svg,cropped from composite recall figure
+12,2532r,r3k1nr/2p1p1bp/1p1pbpp1/pP4N1/3Pq1P1/P1N2P2/2PPQ2P/1RB1KB1R,e4,Black queen,bq,.50,subtests/5_recall/original/R12_2532r.png,subtests/5_recall/hd/R12_2532r_position.svg,cropped from composite recall figure
+13,r41,6Q1/1k1pPqpp/4p3/2b5/p1P1pK2/N3P3/2RPbPBr/3P4,b7,Black king,bk,.50,subtests/5_recall/original/R13_r41.png,subtests/5_recall/hd/R13_r41_position.svg,cropped from composite recall figure
+14,gr10,r3k3/p2n1p2/2p1p1rp/qp1n4/4QpPB/1BP4P/PP3P2/2KR3R,a5,Black queen,bq,.58,subtests/5_recall/original/R14_gr10.png,subtests/5_recall/hd/R14_gr10_position.svg,cropped from composite recall figure
+15,ninoa,rnbq1rk1/pp3ppp/4p3/2pn4/1b1P4/2N1PN2/PPQ2PPP/R1B1KB1R,c3,White knight,wn,.85,subtests/5_recall/original/R15_ninoa.png,subtests/5_recall/hd/R15_ninoa_position.svg,cropped from composite recall figure
+16,r51,NPp1r1pB/b2bqpRB/3Pk1P1/2Q3p1/p5P1/n3K3/p1R1N3/n2PPPpr,g2,Empty,empty,.30,subtests/5_recall/original/R16_r51.png,subtests/5_recall/hd/R16_r51_position.svg,cropped from composite recall figure
+17,pc54,r4rk1/pppq1pp1/1b1pbnnp/8/3PP3/2NBBN1P/PP1Q1PP1/R4RK1,g6,Black knight,bn,.62,subtests/5_recall/original/R17_pc54.png,subtests/5_recall/hd/R17_pc54_position.svg,cropped from composite recall figure
+18,r61,4pKP1/1Q2pBB1/N3PR1q/1p2r1p1/1pNPRbp1/nP2P1pb/2nP3r/6Pk,g2,Empty,empty,.31,subtests/5_recall/original/R18_r61.png,subtests/5_recall/hd/R18_r61_position.svg,cropped from composite recall figure
