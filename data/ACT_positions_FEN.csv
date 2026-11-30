@@ -1,0 +1,99 @@
+item,code,task,fen,solution,solution_san,probe_square,probe_answer,original_source
+A01,ej1wb1-b7,Choose-a-move A,8/1q4k1/8/8/8/6K1/8/1R6 w - - 0 1,b1-b7,Rxb7+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A02,ej3we4-d6,Choose-a-move A,k7/8/3r4/8/4N3/5K2/5P2/8 w - - 0 1,e4-d6,Nxd6,,,GIF from Wayback Machine capture (26 Apr 2019)
+A03,bl193wc4-f7,Choose-a-move A,R7/5qpk/1p6/2p1rb1p/2Q5/2P3P1/1P3P1P/7K w - - 0 1,c4-f7,Qxf7,,,GIF from Wayback Machine capture (26 Apr 2019)
+A04,bl373we1-h1,Choose-a-move A,1r3r2/4Nppk/5b2/qppP4/8/1P3P2/P1P3P1/1K1RR3 w - - 0 1,e1-h1,Rh1+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A05,bl805wg1-g8,Choose-a-move A,rr3b1k/2p2p2/b4N1p/q3p3/2P5/8/PP3P2/KN1R2R1 w - - 0 1,g1-g8,Rg8#,,,GIF from Wayback Machine capture (26 Apr 2019)
+A06,bl14we1-e5,Choose-a-move A,r2qr2k/6pp/pp1p4/3Pn1N1/8/1P4P1/P2Q3P/R3R1K1 w - - 0 1,e1-e5,Rxe5,,,GIF from Wayback Machine capture (26 Apr 2019)
+A07,bl455wg7-h7,Choose-a-move A,3r1r1k/p3bpR1/1p1p1n1p/4pP1q/2N1P3/1P2BPQP/P4K2/6R1 w - - 0 1,g7-h7,Rh7+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A08,bl201wc5-c6,Choose-a-move A,6r1/pkpq3p/6p1/2P5/2NPnP2/1P5R/7K/3Q4 w - - 0 1,c5-c6,c6+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A09,bl306wd4-e4,Choose-a-move A,4r1k1/p4p1p/1p3qpB/3b4/1P1R4/P1Q5/5PPP/6K1 w - - 0 1,d4-e4,Re4,,,GIF from Wayback Machine capture (26 Apr 2019)
+A10,bl807wd4-h8,Choose-a-move A,3B2k1/1b3p1p/p5p1/1p5q/3Q4/1P3P2/P1r3PP/3R2K1 w - - 0 1,d4-h8,Qh8+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A11,bl25wf6-f7,Choose-a-move A,rr3nk1/6q1/2p1pRP1/3pP1Qp/6p1/2P3P1/N6P/K1R5 w - - 0 1,f6-f7,Rf7,,,GIF from Wayback Machine capture (26 Apr 2019)
+A12,bl524wd6-d8,Choose-a-move A,rr4k1/1q3ppp/1bQRp3/6P1/4P3/P4N2/1P6/K3R3 w - - 0 1,d6-d8,Rd8+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A13,bl617wg3-g7,Choose-a-move A,r4r1k/1p1bbppp/1qp1pn2/4B3/3P3P/1P1B1QR1/P3NPP1/1K1R4 w - - 0 1,g3-g7,Rxg7,,,GIF from archived site
+A14,bl29wb7-e7,Choose-a-move A,3rkn2/1Q2b2p/2p1p3/p2q4/n3NP2/2P1K1R1/P2B3P/2N5 w - - 0 1,b7-e7,Qxe7+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A15,bl237wh6-h4,Choose-a-move A,2r5/pp2kp2/3q1p1Q/3Pp3/6b1/1B6/P1P3PP/1K3R2 w - - 0 1,h6-h4,Qh4,,,GIF from archived site
+A16,bl407wh5-g6,Choose-a-move A,r1bq1rk1/ppp2pp1/2np1n1p/3Np1NQ/7P/1B1P4/PPP2PP1/2KR3R w - - 0 1,h5-g6,Qg6,,,GIF from archived site
+A17,bl538wb5-e8,Choose-a-move A,r2k3r/pp3pb1/3p3p/1BpP2p1/Q7/P1P2q2/1P3P2/R3R1K1 w - - 0 1,b5-e8,Be8,,,GIF from archived site
+A18,bl113wa2-a6,Choose-a-move A,r6k/1p4pp/p2q4/1r3P2/2npQ2P/6P1/R1PB1P2/2K1R3 w - - 0 1,a2-a6,Rxa6,,,GIF from archived site
+A19,bl414wg5-d2,Choose-a-move A,3rr1k1/3nbppp/p1R2n2/qp1Bp1B1/4P3/5N1P/PP3PP1/2RQ2K1 w - - 0 1,g5-d2,Bd2,,,GIF from archived site
+A20,bl526wc5-e4,Choose-a-move A,4r2k/5Qpp/8/2N5/3n2p1/8/2P3PP/4qR1K w - - 0 1,c5-e4,Ne4,,,GIF from archived site
+A21,S69wa2-a4,Choose-a-move A,r3k2r/5ppp/p3p3/1p1p4/1PpP4/2P1P3/P3KPPP/RR6 w - - 0 1,a2-a4,a4,,,GIF from archived site
+A22,ej6wc1-a3,Choose-a-move A,r1bqk2r/pp1n1ppp/2p2n2/3p4/P2Pp3/2P1P3/2PN1PPP/R1BQKB1R w - - 0 1,c1-a3,Ba3,,,GIF from archived site
+A23,ej2wb5-c6,Choose-a-move A,2b5/ppp1k1pp/2n1p3/1BNp1p2/3P3P/PP2P1P1/1P1K1P2/8 w - - 0 1,b5-c6,Bxc6,,,GIF from archived site
+A24,E27wb2-b4,Choose-a-move A,r2qrnk1/pp2bppp/2p1bn2/3p2B1/3P4/2NBPN2/PPQ2PPP/1R3RK1 w - - 0 1,b2-b4,b4,,,GIF from archived site
+A25,S13wg2-f1,Choose-a-move A,2k4r/p1b2p2/Pp1r1q1p/1Pp1p3/4P1pP/2P1R1P1/5PB1/1RQ3K1 w - - 0 1,g2-f1,Bf1,,,GIF from archived site
+A26,S49wf2-g1,Choose-a-move A,rnbq1rk1/ppp4p/3p2p1/3Pp2n/2P1Pp1b/2N2P2/PP1QNBPP/2KR1B1R w - - 0 1,f2-g1,Bg1,,,GIF from Wayback Machine capture (26 Apr 2019)
+A27,E45wd1-d5,Choose-a-move A,4k2r/1p3ppp/p1n5/2r1p3/4P3/2N5/PP2KPPP/2RR4 w - - 0 1,d1-d5,Rd5,,,GIF from archived site
+A28,S102wf3-e4,Choose-a-move A,r3kb1r/pp4p1/2p1p1p1/4p3/8/2PqPQ1P/PP1N2P1/1R2K2R w - - 0 1,f3-e4,Qe4,,,GIF from archived site
+A29,S25wg2-f3,Choose-a-move A,r4r2/pppqbpk1/2n1b2p/4p1p1/3pP3/3P2PP/PPPN1PBK/R2Q1RN1 w - - 0 1,g2-f3,Bf3,,,GIF from archived site
+A30,S261we2-e3,Choose-a-move A,4r1k1/1b4pp/p1p1r3/2Pp1qb1/PP2p3/2N3B1/4RPPP/3RQ1K1 w - - 0 1,e2-e3,Re3,,,GIF from archived site
+A31,ej5wc7-c8,Choose-a-move A,8/2P5/4k3/8/4K3/8/8/8 w - - 0 1,c7-c8,c8=Q+,,,GIF from Wayback Machine capture (26 Apr 2019)
+A32,ej2wc2-c4,Choose-a-move A,8/8/8/1Pk5/8/8/2P3K1/8 w - - 0 1,c2-c4,c4,,,GIF from Wayback Machine capture (26 Apr 2019)
+A33,ej4wc6-b4,Choose-a-move A,8/8/2N5/8/8/4k3/p6K/8 w - - 0 1,c6-b4,Nb4,,,GIF from Wayback Machine capture (26 Apr 2019)
+A34,po171wd6-e5,Choose-a-move A,8/2P5/3K4/5b2/1p6/6k1/8/8 w - - 0 1,d6-e5,Ke5,,,GIF from Wayback Machine capture (26 Apr 2019)
+A35,po55wa5-a6,Choose-a-move A,8/p7/8/PP1k4/1K6/8/8/8 w - - 0 1,a5-a6,a6,,,GIF from archived site
+A36,po386wc2-b2,Choose-a-move A,6k1/p1P5/P1r5/2p1K3/8/8/2R5/8 w - - 0 1,c2-b2,Rb2,,,GIF from archived site
+A37,po551wf8-g6,Choose-a-move A,5N2/4P3/7k/6r1/8/8/8/4K3 w - - 0 1,f8-g6,Ng6,,,GIF from archived site
+A38,po313wh8-h3,Choose-a-move A,7R/8/8/8/3kp3/8/r7/4K3 w - - 0 1,h8-h3,Rh3,,,GIF from Wayback Machine capture (26 Apr 2019)
+A39,po252we8-g7,Choose-a-move A,3kN2b/2p4P/2p2p2/2P2P1K/8/8/8/8 w - - 0 1,e8-g7,Ng7,,,GIF from Wayback Machine capture (26 Apr 2019)
+A40,po167wf4-g3,Choose-a-move A,8/8/8/8/3p1B2/4p3/5p2/5K1k w - - 0 1,f4-g3,Bg3,,,GIF from Wayback Machine capture (26 Apr 2019)
+B01,ej2wc3-e5,Choose-a-move B,7k/1K6/8/4q3/8/2B5/2P5/8 w - - 0 1,c3-e5,Bxe5+,,,GIF from archived site
+B02,ej4wb6-a7,Choose-a-move B,7k/q5pp/1P6/8/8/8/6PP/7K w - - 0 1,b6-a7,bxa7,,,GIF from archived site
+B03,bl454wc2-h7,Choose-a-move B,1b3rk1/2q3p1/p7/2p3N1/2p4P/2P3n1/1PQ3P1/4R1K1 w - - 0 1,c2-h7,Qh7#,,,GIF from archived site
+B04,bl523wf7-f6,Choose-a-move B,r3q2k/5Q1p/1pb2bp1/5p2/2B5/PP3N2/K1P3P1/8 w - - 0 1,f7-f6,Qxf6#,,,GIF from archived site
+B05,bl71wa7-e7,Choose-a-move B,8/R7/1p2k3/2p1q1p1/2P1Q3/1P2K1P1/7r/8 w - - 0 1,a7-e7,Re7+,,,GIF from archived site
+B06,bl194wb4-d6,Choose-a-move B,5q2/1p2k3/p2p4/5bp1/1B6/P2P1P2/2K3P1/1Q6 w - - 0 1,b4-d6,Bxd6+,,,GIF from archived site
+B07,bl511we4-f6,Choose-a-move B,3R1rk1/p5pp/1p1Q4/5qP1/4Nn2/1P6/P5PP/7K w - - 0 1,e4-f6,Nf6+,,,GIF from archived site
+B08,bl375wh4-h5,Choose-a-move B,1r2r3/p1q2p1k/R5p1/3p3b/7Q/1P4R1/3B1PPP/6K1 w - - 0 1,h4-h5,Qxh5+,,,GIF from archived site
+B09,bl457we7-d7,Choose-a-move B,3k1r2/4R3/2pB4/pqP2b1p/3P4/2Pp2P1/8/2K1Q3 w - - 0 1,e7-d7,Rd7+,,,GIF from archived site
+B10,bl608wd5-f6,Choose-a-move B,1r3rk1/5ppp/8/1pbN3Q/2p1P3/2Bn1P2/1P3qPP/RR5K w - - 0 1,d5-f6,Nf6+,,,GIF from archived site
+B11,bl210wd3-d8,Choose-a-move B,1rb1k2r/2p2ppp/2p5/4p3/2P1n1q1/3Q4/PPPB2PP/2KR2NR w - - 0 1,d3-d8,Qd8+,,,GIF from archived site
+B12,bl315wd2-d5,Choose-a-move B,r3r1k1/4b1pp/3p3P/6P1/2p1b1q1/4B3/PP1Q2B1/K5RR w - - 0 1,d2-d5,Qd5+,,,GIF from archived site
+B13,bl812wh1-h8,Choose-a-move B,r4rk1/2qnppb1/4p1p1/4P1N1/1p1P1P2/1P6/1KP1N3/3R2QR w - - 0 1,h1-h8,Rh8+,,,GIF from archived site
+B14,bl104wc7-b7,Choose-a-move B,rr4k1/R1Q2ppp/4pq2/8/7n/3P4/2P2NPP/5R1K w - - 0 1,c7-b7,Qb7,,,GIF from archived site
+B15,bl463we6-f5,Choose-a-move B,4br2/p1q1p1k1/4Q1p1/1pN2n2/1P1b4/8/P3B1PP/4BR1K w - - 0 1,e6-f5,Qxf5,,,GIF from archived site
+B16,bl619wd3-g6,Choose-a-move B,2r2rk1/1R3pp1/n3pP1n/q2p4/p2P1NP1/R2Q1P1p/2N4P/6K1 w - - 0 1,d3-g6,Qg6,,,GIF from archived site
+B17,bl217wb6-c6,Choose-a-move B,r4r2/2k2qpp/pRbbR3/P2p1P2/P1pP2P1/2B2Q2/2B5/6K1 w - - 0 1,b6-c6,Rxc6+,,,GIF from archived site
+B18,bl320wa7-g7,Choose-a-move B,5rk1/R6p/3pp3/2p1n2r/2q5/2B5/1PQ2PPP/5RK1 w - - 0 1,a7-g7,Rg7+,,,GIF from archived site
+B19,bl664wd4-e6,Choose-a-move B,rn2k2r/1bQ1qpp1/p3p3/2bp4/P2N3p/2PB4/1P3PPP/R1B1R1K1 w - - 0 1,d4-e6,Nxe6,,,GIF from archived site
+B20,bl824wa2-a4,Choose-a-move B,r4r2/6kp/2pqppp1/pbR5/3P4/4QN2/PP3PPP/2R3K1 w - - 0 1,a2-a4,a4,,,GIF from archived site
+B21,ej5wg5-f6,Choose-a-move B,5rk1/2b2ppp/pp3n2/2p1p1B1/4P3/2NP4/PPP2PPP/5RK1 w - - 0 1,g5-f6,Bxf6,,,GIF from archived site
+B22,ej7wd4-d5,Choose-a-move B,2r3k1/1ppq1pp1/p1n2n1p/8/3P4/1PBQ1N1P/P4PP1/3R2K1 w - - 0 1,d4-d5,d5,,,GIF from archived site
+B23,E5wf1-e1,Choose-a-move B,r2qk2r/ppp2ppp/1n1p1nb1/8/2PP4/2NB2P1/PP3PP1/R1BQ1RK1 w - - 0 1,f1-e1,Re1+,,,GIF from archived site
+B24,E2wa1-d1,Choose-a-move B,r2q1rk1/pbp1bppp/1p2pn2/6B1/3P4/3B1N2/PPP1QPPP/R4RK1 w - - 0 1,a1-d1,Rad1,,,GIF from archived site
+B25,ej3wa4-d7,Choose-a-move B,r2q1rk1/1ppn1ppp/p2np3/3p4/B2P4/2P1PN2/P1P1QPPP/R4RK1 w - - 0 1,a4-d7,Bxd7,,,GIF from archived site
+B26,S172wh2-h4,Choose-a-move B,r3k1nr/pp1nq1p1/1bp1b2p/3pPp2/3P1B2/2PB1N2/PP1NQ1PP/R3K2R w - - 0 1,h2-h4,h4,,,GIF from archived site
+B27,S156wa4-a5,Choose-a-move B,r4rk1/pb1qn1pp/1pnNp3/3pPp2/PP1P1P2/5N2/3Q2PP/R3KB1R w - - 0 1,a4-a5,a5,,,GIF from archived site
+B28,S237wb1-b4,Choose-a-move B,rn2k2r/p4pp1/1p2p2p/1P1pPn1P/2qP4/5N2/2PB1PP1/RQ2K2R w - - 0 1,b1-b4,Qb4,,,GIF from archived site
+B29,S162wc4-c5,Choose-a-move B,r2qr1k1/1bpn1p1p/1p3bp1/p3p3/P1P5/4PN1P/1PQ1BPPB/R2R2K1 w - - 0 1,c4-c5,c5,,,GIF from archived site
+B30,S165wc4-c5,Choose-a-move B,r2q1rk1/5pp1/2pbpn2/pp3b1P/2PPp2P/1P2P3/PBQNBP2/2KR3R w - - 0 1,c4-c5,c5,,,GIF from archived site
+B31,ej6wd7-d8,Choose-a-move B,k7/3R4/1K6/4r3/8/8/8/8 w - - 0 1,d7-d8,Rd8#,,,GIF from archived site
+B32,ej3we3-a3,Choose-a-move B,8/8/8/5K2/8/4R3/p2k4/8 w - - 0 1,e3-a3,Ra3,,,GIF from archived site
+B33,po22wh3-h2,Choose-a-move B,8/8/8/6p1/5kP1/7K/8/8 w - - 0 1,h3-h2,Kh2,,,GIF from archived site
+B34,po280wf6-f5,Choose-a-move B,8/6P1/5K1r/8/8/8/8/3k4 w - - 0 1,f6-f5,Kf5,,,GIF from archived site
+B35,po8we4-e5,Choose-a-move B,8/8/3p4/2k5/4P3/8/8/1K6 w - - 0 1,e4-e5,e5,,,GIF from archived site
+B36,po172wc4-d5,Choose-a-move B,8/p7/Pp1kB3/1Ppn2K1/2P5/8/8/8 w - - 0 1,c4-d5,cxd5,,,GIF from archived site
+B37,po13wg2-h1,Choose-a-move B,8/8/8/4p1p1/8/5P2/6K1/3k4 w - - 0 1,g2-h1,Kh1,,,GIF from archived site
+B38,po187wh3-g2,Choose-a-move B,8/8/5p2/5p2/5P2/3p3B/5k1P/3K4 w - - 0 1,h3-g2,Bg2,,,GIF from archived site
+B39,po12wc2-b1,Choose-a-move B,8/8/5k2/8/p7/8/1PK5/8 w - - 0 1,c2-b1,Kb1,,,GIF from archived site
+B40,po287wd1-d2,Choose-a-move B,8/8/3k4/8/8/5pp1/8/3KR3 w - - 0 1,d1-d2,Kd2,,,GIF from archived site
+R01,016nr,Recall,6k1/6pp/3pp3/B1p1b3/P1P3P1/3P1K1P/5R2/3r4,,,d7,empty,cropped from composite recall figure
+R02,016lfnr,Recall,3q4/3p1p2/5P2/1p5b/N1P2k2/2R4B/P4P1K/8,,,h3,wb,cropped from composite recall figure
+R03,cent2,Recall,8/8/p7/P2P2k1/3K1p1p/7P/8/8,,,d6,empty,cropped from composite recall figure
+R04,r11,Recall,1PP4p/6p1/4k3/8/8/4P3/R7/p5rK,,,g7,bp,cropped from composite recall figure
+R05,016lfr,Recall,3qb1k1/p4r2/R1p5/6p1/4n3/5N2/PK3P2/B5Q1,,,e8,bb,cropped from composite recall figure
+R06,1724nr,Recall,1r4k1/3q1ppp/2pp1bb1/p3pN2/P3PPP1/3PB2P/2P5/3QR1K1,,,h3,wp,cropped from composite recall figure
+R07,gr15,Recall,2r4k/pr2p1bp/2n1N1p1/2pp4/2N2P2/2P2R2/PP1P2PP/1R4K1,,,c8,br,cropped from composite recall figure
+R08,r21,Recall,2P3kp/8/8/8/3K2pp/7P/4P3/8,,,h3,wp,cropped from composite recall figure
+R09,r31,Recall,1ppp2pk/QB5N/1Pr2PK1/3pq3/3R4/P1P5/P4bp1/1P1b1Pp1,,,g6,wk,cropped from composite recall figure
+R10,1724r,Recall,r1b3k1/pp3ppp/1b2p3/4N2q/2P5/3QP3/PB3PPP/1R4K1,,,c4,wp,cropped from composite recall figure
+R11,1724lf,Recall,1rb1r3/6bp/pp2kp2/7p/7P/2PN1PP1/P3P3/1R2KB1R,,,b1,wr,cropped from composite recall figure
+R12,2532r,Recall,r3k1nr/2p1p1bp/1p1pbpp1/pP4N1/3Pq1P1/P1N2P2/2PPQ2P/1RB1KB1R,,,e4,bq,cropped from composite recall figure
+R13,r41,Recall,6Q1/1k1pPqpp/4p3/2b5/p1P1pK2/N3P3/2RPbPBr/3P4,,,b7,bk,cropped from composite recall figure
+R14,gr10,Recall,r3k3/p2n1p2/2p1p1rp/qp1n4/4QpPB/1BP4P/PP3P2/2KR3R,,,a5,bq,cropped from composite recall figure
+R15,ninoa,Recall,rnbq1rk1/pp3ppp/4p3/2pn4/1b1P4/2N1PN2/PPQ2PPP/R1B1KB1R,,,c3,wn,cropped from composite recall figure
+R16,r51,Recall,NPp1r1pB/b2bqpRB/3Pk1P1/2Q3p1/p5P1/n3K3/p1R1N3/n2PPPpr,,,g2,empty,cropped from composite recall figure
+R17,pc54,Recall,r4rk1/pppq1pp1/1b1pbnnp/8/3PP3/2NBBN1P/PP1Q1PP1/R4RK1,,,g6,bn,cropped from composite recall figure
+R18,r61,Recall,4pKP1/1Q2pBB1/N3PR1q/1p2r1p1/1pNPRbp1/nP2P1pb/2nP3r/6Pk,,,g2,empty,cropped from composite recall figure
