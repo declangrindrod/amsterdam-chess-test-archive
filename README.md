@@ -1,8 +1,12 @@
 # Amsterdam Chess Test (ACT) archive
 
-This repository holds the position diagrams of the original Amsterdam Chess Test (ACT), as given to 259 players at the 1998 Dutch open championship in Dieren (van der Maas and Wagenmakers, 2005). It includes all 98 original board images, high resolution redraws of every position, and FEN transcriptions with solutions and recall answers.
+> **The Amsterdam Chess Test was created by Han L. J. van der Maas and Eric-Jan Wagenmakers at the University of Amsterdam.** All test items, positions, keys and original diagrams are their work. This repository only preserves and documents them. If you use any of this material, please cite their paper:
+>
+> van der Maas, H. L. J., & Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise. *The American Journal of Psychology, 118*(1), 29–60. https://doi.org/10.2307/30039042
 
-The archive was assembled for PhD Project 3 (chess as a proxy of expertise under hypoxia) at the Centre for Brain, Mind and Markets, University of Melbourne. The full task reference (item tables, keys, timings, scoring and the recovery log) is the document *The original Amsterdam Chess Test (ACT): complete task reference*.
+This repository holds the position diagrams of the original ACT, as van der Maas and Wagenmakers gave it to 259 players at the 1998 Dutch open championship in Dieren. It includes all 98 original board images, high resolution redraws of every position, and FEN transcriptions with solutions and recall answers.
+
+The originals were recovered from the authors' own Chess Psychology web pages at the University of Amsterdam, as archived by the Wayback Machine. The archive was assembled by Declan Grindrod for PhD Project 3 (chess as a proxy of expertise under hypoxia) at the Centre for Brain, Mind and Markets, University of Melbourne. It is not affiliated with or endorsed by the original authors. The full task reference (item tables, keys, timings, scoring and the recovery log) is the document *The original Amsterdam Chess Test (ACT): complete task reference*.
 
 ## About the ACT
 
@@ -78,17 +82,44 @@ The HD images were drawn with [python-chess](https://python-chess.readthedocs.io
 * **Recall** items have three images: the position, the blank answer board with the probe square marked by a black circle, and the full answer screen. No original answer screen survives. The layout used here (12 piece types to the right of the board, black row above white, each ordered king, queen, rook, bishop, knight, pawn, with an Empty square below) is a reconstruction consistent with the paper's description.
 * **Predict-a-move** has no original images: the archived web page drew its board with a script and the test program's screens were never published. The 42 positions were redrawn from the game score of Liss vs Hector, Politiken Cup 1996 (C88, 1-0). Item 42 has no reply board because Black resigned.
 
-## Source
+## Credit and citation
 
-van der Maas, H. L. J., and Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise. *American Journal of Psychology, 118*(1), 29–60.
+### The test
 
-Problem sources named in the item codes:
+The Amsterdam Chess Test, its six subtests, item selection, scoring keys and the original diagrams were designed by **Han L. J. van der Maas** and **Eric-Jan Wagenmakers** (University of Amsterdam). Cite their paper whenever you use, adapt or report on this material:
 
-* Bloch, M. (1994). *The art of combination.* London: International Chess Enterprises.
-* Suetin, A. (1976). *Schachstrategie für Fortgeschrittene* (Vols. 1 and 2). Berlin: Sportverlag.
-* Portisch, L., and Sárközy, B. (1986). *Endspiele.* Thun, Switzerland: Harri Deutsch.
-* Euwe items are identified only by their E codes; the paper cites no Euwe source.
+van der Maas, H. L. J., & Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise. *The American Journal of Psychology, 118*(1), 29–60. https://doi.org/10.2307/30039042
+
+```bibtex
+@article{vandermaas2005psychometric,
+  author  = {van der Maas, Han L. J. and Wagenmakers, Eric-Jan},
+  title   = {A psychometric analysis of chess expertise},
+  journal = {The American Journal of Psychology},
+  year    = {2005},
+  volume  = {118},
+  number  = {1},
+  pages   = {29--60},
+  doi     = {10.2307/30039042}
+}
+```
+
+The same reference is in [`CITATION.cff`](CITATION.cff), so GitHub's "Cite this repository" button gives the original paper.
+
+### The positions
+
+The ACT authors took most choose-a-move positions from published problem collections, credited here as in their paper. The items coded ej are new positions written by Wagenmakers.
+
+* Bloch, M. (1994). *The art of combination.* London: International Chess Enterprises. (codes bl)
+* Suetin, A. (1976). *Schachstrategie für Fortgeschrittene* (Vols. 1 and 2). Berlin: Sportverlag. (codes S)
+* Portisch, L., & Sárközy, B. (1986). *Endspiele.* Thun, Switzerland: Harri Deutsch. (codes po)
+* Euwe (codes E): the paper names no Euwe source, so these items are identified only by their codes.
+
+Predict-a-move replays the game Liss vs Hector, Politiken Cup, Copenhagen, 1996.
+
+### This archive
+
+The recovery from the Wayback Machine, the FEN transcriptions, the checks and the HD redraws were done by Declan Grindrod (University of Melbourne). The HD images were drawn with [python-chess](https://python-chess.readthedocs.io/). The recall answer screen and the predict-a-move boards are reconstructions, not original ACT materials (see above).
 
 ## Rights
 
-The original diagrams and test materials belong to their authors (van der Maas and Wagenmakers, University of Amsterdam) and are kept here for research use. The HD redraws and FEN files were produced for this project.
+The original diagrams and test materials belong to van der Maas and Wagenmakers and are kept here for research use only. They are not covered by any licence granted by this repository. For any other use, please contact the original authors.
