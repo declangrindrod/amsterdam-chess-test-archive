@@ -47,6 +47,8 @@ In the data, recall breaks the naming used by the other tasks: MEM1 to MEM18 hol
 
 High and low frequency together form the non-random score MEMNR (12 items).
 
+**1998 answers.** [data/responses_1998/recall_answers.csv](../../data/responses_1998/recall_answers.csv) lists every answer given on each item, with the players' mean Elo and response time; [item_summary.csv](../../data/responses_1998/item_summary.csv) gives each item's mean score, response time and correlation with Elo.
+
 ---
 
 [← 4. Verbal knowledge](../4_verbal_knowledge/README.md) · [Overview](../../README.md) · [6. Choose-a-move B →](../6_choose_a_move_B/README.md)

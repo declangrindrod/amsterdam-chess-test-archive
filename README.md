@@ -4,7 +4,7 @@
 >
 > van der Maas, H. L. J., & Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise. *The American Journal of Psychology, 118*(1), 29–60. https://doi.org/10.2307/30039042
 
-This repository holds the original Amsterdam Chess Test (ACT), as given to 259 players at the 1998 Dutch open championship in Dieren: every item, answer key and scoring rule of its six subtests, the original diagrams for all 98 board positions, redraws of every position in high definition (HD), and machine-readable versions of all items and keys. It is not affiliated with or endorsed by the original authors.
+This repository holds the original Amsterdam Chess Test (ACT), as given to 259 players at the 1998 Dutch open championship in Dieren: every item, answer key and scoring rule of its six subtests, the original diagrams for all 98 board positions, redraws of every position in high definition (HD), machine-readable versions of all items and keys, a summary of every answer given in 1998, and the scripts that check the data and draw the boards. It is not affiliated with or endorsed by the original authors.
 
 ## The six subtests
 
@@ -13,6 +13,8 @@ The Amsterdam Chess Test (ACT) is a computer test of chess skill with six subtes
 Before the tests, players answered general questions: name, sex, age, rating, nationality, hours of practice per week, rated games in the last year and computer experience. All tasks were answered with the mouse, in Dutch or English.
 
 The order was chosen to mix test formats, because pilot testing showed that choose-a-move and predict-a-move were mentally demanding.
+
+**Languages.** Players took the ACT in Dutch or English. The verbal knowledge and motivation items are given here in both languages, from the authors' original files; the four board tasks show only chess positions.
 
 | Order | Subtest | Items | Time per item | Answer | Scoring | On its page |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -34,25 +36,30 @@ The order was chosen to mix test formats, because pilot testing showed that choo
 ```
 subtests/
   1_choose_a_move_A/     README.md (task, scoring, all 40 items with boards and solutions), original/, hd/
-  2_motivation/          README.md (all 30 statements, subscales, keying)
+  2_motivation/          README.md (all 30 statements in English and Dutch, subscales, keying)
   3_predict_a_move/      README.md (the game, all 42 items with boards, full scoring list), hd/
-  4_verbal_knowledge/    README.md (all 18 questions, options, answer key)
+  4_verbal_knowledge/    README.md (all 18 questions in English and Dutch, answer key)
   5_recall/              README.md (all 18 items with boards and answers), original/, hd/
   6_choose_a_move_B/     README.md, original/, hd/
-data/                    every item and key as CSV, for analysis
+data/                    every item and key as CSV; README.md explains every column
   choose_a_move_items.csv      both forms: source, FEN, solution, 1998 accuracy, image paths
   recall_items.csv             FEN, probe square, correct answer, 1998 results
   predict_a_move_items.csv     FEN, Liss's move, Hector's reply, maximum points
   predict_a_move_scoring.csv   every move that earns points (136), with its points
-  verbal_knowledge_items.csv   question, four options, key, 1998 results
-  motivation_items.csv         statement, subscale, direction, reverse scoring
+  verbal_knowledge_items.csv   question and four options (English and Dutch), key, 1998 results
+  motivation_items.csv         statement (English and Dutch), subscale, direction, reverse scoring
+  responses_1998/              every answer given in 1998, summarised per item and per answer
+scripts/                 check the data, draw the HD boards, summarise the 1998 answers
 docs/
   scoring.md             speed weighted scores (CISRT), totals and subscales, published reliabilities
   recovery.md            how the original images were recovered, and the checks on the transcriptions
   sources.md             the test, the problem books, the original item files, software and data
+  archived_site_files.txt   every file on the two archived ACT web sites
+  wayback_links.md       links to the archived pages, data file and papers in the Wayback Machine
 archive/
   screenshot_stopgap/    superseded screenshot crops, kept to document the recovery
 CITATION.cff
+LICENSE                  CC BY 4.0, for this archive's own work (see below)
 ```
 
 In each subtest folder, `original/` holds the 1998 diagrams and `hd/` the redraws (SVG and 2000 px PNG). File names start with the task letter and item number (A, B, R, P), followed by the item code where there is one.
@@ -86,7 +93,7 @@ The problem books the positions come from, the original item files, and the soft
 
 The recovery, FEN transcriptions, checks and HD redraws were done by Declan Grindrod (University of Melbourne, ORCID [0009-0005-4255-9800](https://orcid.org/0009-0005-4255-9800)). If you use them, please cite this archive as well as the original paper:
 
-Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN transcriptions and HD redraws* (Version 1.0) [Data set]. GitHub. https://github.com/declangrindrod/amsterdam-chess-test-archive
+Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN transcriptions and HD redraws* [Data set]. GitHub. https://github.com/declangrindrod/amsterdam-chess-test-archive
 
 ```bibtex
 @misc{grindrod2026actarchive,
@@ -94,7 +101,6 @@ Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN
   orcid        = {0009-0005-4255-9800},
   title        = {Amsterdam Chess Test ({ACT}) archive: Original diagrams, {FEN} transcriptions and {HD} redraws},
   year         = {2026},
-  version      = {1.0},
   howpublished = {GitHub},
   url          = {https://github.com/declangrindrod/amsterdam-chess-test-archive},
   note         = {Data set}
@@ -103,6 +109,13 @@ Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN
 
 GitHub's "Cite this repository" button gives this citation, from [`CITATION.cff`](CITATION.cff), which also lists the original paper as a reference.
 
-## Rights
+## Licence and rights
 
-The original diagrams and test materials belong to van der Maas and Wagenmakers and are kept here for research use only. They are not covered by any licence granted by this repository. For any other use, please contact the original authors.
+**This archive's own work** is licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You may share and adapt it for any purpose, as long as you credit it (see [Citing this archive](#citing-this-archive)) and say what you changed. This covers:
+
+* the HD redraws in `subtests/*/hd/`, including the reconstructed recall answer screens;
+* the transcriptions and tables in [data/](data), including the summaries of the 1998 answers;
+* the documentation (the README files and [docs/](docs));
+* the code in [scripts/](scripts).
+
+**The original test materials are not covered by this licence.** The Amsterdam Chess Test, its items, keys and scoring rules, and the original 1998 diagrams in `subtests/*/original/` belong to van der Maas and Wagenmakers. They are kept here for research use, with credit to the authors. For any other use, please contact the original authors. The choose-a-move positions themselves come from the problem books credited in [docs/sources.md](docs/sources.md#the-positions).

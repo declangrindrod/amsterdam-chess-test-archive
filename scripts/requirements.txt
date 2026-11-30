@@ -1,0 +1,6 @@
+# Versions used to produce the files in this repository.
+chess==1.11.2        # python-chess: positions, legality checks, board SVGs
+CairoSVG==2.9.1      # SVG to PNG
+Pillow==12.3.0       # PNG comparison in draw_boards.py --check
+pandas==3.0.5        # summarise_1998_responses.py
+pyreadstat==1.3.8    # reads the SPSS data file opennkweb.sav

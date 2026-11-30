@@ -1,0 +1,107 @@
+FILES ON THE ARCHIVED ACT WEB SITES
+===================================
+
+Part of the Amsterdam Chess Test archive (README.md at the top of the repository).
+
+Han van der Maas published the ACT on two University of Amsterdam web sites,
+both now offline. This list gives every file the Wayback Machine holds for
+them, from its file index (CDX API), checked on 30 Nov 2026. Links to the
+captures are in docs/wayback_links.md.
+
+Status in this repository:
+  [in repo]   the file, or its content, is in this repository
+  [content]   its content is transcribed here (items, keys, scoring)
+  [not here]  not copied here; available through the Wayback Machine
+
+
+1. NEWER SITE: Chess Psychology page
+------------------------------------
+Address: hvandermaas.socsci.uva.nl/Homepage_Han_van_der_Maas/Chess_Psychology_files/
+Captured 26 to 28 April 2019.
+
+Item files
+  opgainfo.htm             choose-a-move A: items, solutions, 1998 accuracy   [content]
+  opgainfo_files/          its pictures: 40 diagram GIFs (item n is image     [in repo]
+                           number 3n), plus .pct files (Word's copies) and
+                           odd numbered GIFs that duplicate the diagrams
+  opgbinfo.htm             choose-a-move B: items, solutions, 1998 accuracy   [content]
+  opgbinfo_files/          its pictures: the 40 form B diagram GIFs           [in repo]
+  liss.htm                 predict-a-move scoring list ("LISS scoring:        [content]
+                           Move and points per move")
+  vragenspiriteng.htm      motivation questionnaire, English, with keying     [content]
+  vragenverbaleng.htm      verbal knowledge test, English, with key           [content]
+  recall.htm               recall: order, probe squares, correct answers      [content]
+  recall_files/            filelist.xml; image001.gif and image003.gif (both  [in repo]
+                           the recall summary figure); image002.pct
+
+Data and papers
+  opennkweb.sav            1998 ACT data file, SPSS format, 259 players       [not here]
+  Han1chess.pdf            paper                                              [not here]
+
+Other files
+  droppedImage.png         a single board with answer statistics,             [not here]
+                           apparently Figure 2 of the 2005 paper
+  droppedImage_1.png       page decoration                                    [not here]
+  shapeimage_1.jpg         page decoration                                    [not here]
+  image002.jpg             picture on the page                                [not here]
+  Chess_Psychology.css,    page style and script files                        [not here]
+  Chess_Psychology.js and
+  two browser style sheets
+
+
+2. OLDER SITE: ACT pages
+------------------------
+Address: users.fmg.uva.nl/hvandermaas/chesshtml/
+Captured between 2005 and 2009.
+
+Pages
+  act.htm                  main ACT page                                      [not here]
+  act_files/               image001.jpg and image002.jpg, photos of the        [not here]
+                           testing room
+  frame.htm, Menu.htm,     frame, menu and header of the site                 [not here]
+  Top.htm, empty.htm
+  authornote.htm           author note                                        [not here]
+
+Item files (as on the newer site, plus the Dutch versions)
+  opgainfo.htm, opgbinfo.htm, recall.htm with recall_files/                   [content]
+  vragenspiriteng.htm      motivation questionnaire, English                  [content]
+  vragenspiritnl.htm       motivation questionnaire, Dutch                    [content]
+  vragenverbaleng.htm      verbal knowledge test, English                     [content]
+  vragenverbalnl.htm       verbal knowledge test, Dutch                       [content]
+
+Predict-a-move game
+  Liss.htm                 page showing the game                              [not here]
+  Liss.pgn                 the game score, Liss vs Hector, Copenhagen 1996    [content]
+  liss/                    game viewer: chess.js, liss_pgn.htm,                [not here]
+                           liss_pgn_dia.htm, liss_pgn_game1.htm,
+                           loadinfo.html, liss_pgn.css and the piece images
+                           fss32.gif, fst32.gif, fwb32.gif
+
+Data, slides and photos
+  opennkweb.sav            1998 ACT data file (same as on the newer site)     [not here]
+  ACTmaas.ppt              "Schaakpsychologie", talk by Han van der Maas,     [not here]
+                           2004, in Dutch, 23 slides
+  AmsterdamChessTest.pdf   paper                                              [not here]
+  chess1.jpg, chess3.jpg,  photos                                             [not here]
+  chess4.jpg, chess5.jpg
+
+No longer working
+  ChessTestLogin.htm, acttest.htm   return only errors (the online test)
+
+
+3. RELATED PAPERS
+-----------------
+Address: users.fmg.uva.nl/hvandermaas/papers/
+
+  Han1chess.pdf
+  chesspaperfinal3.pdf
+  MaGWchess2.pdf
+  ajp.read26-2003.pdf      draft of the 2005 paper
+
+
+4. NOT FOUND ON EITHER SITE
+---------------------------
+  Images of the 42 predict-a-move positions: the web page drew its board with
+  a script from the game's move list, and the test program's screens were
+  never published. Redrawn here from the game score.
+  The recall answer screens and the practice items: no copies survive.

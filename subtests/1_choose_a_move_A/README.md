@@ -57,6 +57,8 @@ Click a board to open its HD redraw. All positions, with FENs, are in [data/choo
 | <a href="hd/A39_po252we8-g7.svg"><img src="original/A39_po252we8-g7.gif" width="110" alt="A39"></a> | 39 | Endgame | Portisch and Sárközy (1986), no. 252 | e8-g7 (Ng7) | .23 |
 | <a href="hd/A40_po167wf4-g3.svg"><img src="original/A40_po167wf4-g3.gif" width="110" alt="A40"></a> | 40 | Endgame | Portisch and Sárközy (1986), no. 167 | f4-g3 (Bg3) | .28 |
 
+**1998 answers.** [data/responses_1998/choose_a_move_choices.csv](../../data/responses_1998/choose_a_move_choices.csv) lists every move chosen on each item, with the players' mean Elo and response time; [item_summary.csv](../../data/responses_1998/item_summary.csv) gives each item's mean score, response time and correlation with Elo.
+
 ---
 
 [Overview](../../README.md) · [2. Motivation questionnaire →](../2_motivation/README.md)

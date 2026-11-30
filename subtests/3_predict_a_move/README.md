@@ -63,6 +63,8 @@ Click a board to enlarge it. Moves are in standard notation.
 | <a href="hd/P41_item.svg"><img src="hd/P41_item.svg" width="110" alt="P41"></a> | 41 | Endgame | Rg6 | Rf8 | Rg6 2, Rf4+ 1 | 2 | [after Liss](hd/P41_after_Liss_Rg6.svg) · [after Hector](hd/P41_after_Hector_Rf8.svg) |
 | <a href="hd/P42_item.svg"><img src="hd/P42_item.svg" width="110" alt="P42"></a> | 42 | Endgame | f6 | (Black resigns) | f6 2, Rf4+ 1, Rg7 1 | 2 | [after Liss](hd/P42_after_Liss_f6.svg) |
 
+**1998 answers.** [data/responses_1998/predict_a_move_choices.csv](../../data/responses_1998/predict_a_move_choices.csv) lists every move chosen on each item, with its points and the players' mean Elo and response time; [item_summary.csv](../../data/responses_1998/item_summary.csv) gives each item's mean score, response time and correlation with Elo.
+
 ---
 
 [← 2. Motivation questionnaire](../2_motivation/README.md) · [Overview](../../README.md) · [4. Verbal knowledge →](../4_verbal_knowledge/README.md)
