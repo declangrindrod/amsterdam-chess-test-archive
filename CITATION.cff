@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: >-
-  If you use this archive, please cite it as below. The Amsterdam Chess
-  Test itself was created by Han L. J. van der Maas and Eric-Jan
-  Wagenmakers: please also cite their original paper, listed under
-  references.
+  The Amsterdam Chess Test was created by Han L. J. van der Maas and
+  Eric-Jan Wagenmakers. If you use this archive, please cite their original
+  paper as well as the archive itself: van der Maas, H. L. J., &
+  Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise.
+  The American Journal of Psychology, 118(1), 29-60.
+  https://doi.org/10.2307/30039042
 title: "Amsterdam Chess Test (ACT) archive: original diagrams, FEN transcriptions and HD redraws"
 type: dataset
 license: CC-BY-4.0
