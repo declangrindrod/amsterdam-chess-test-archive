@@ -103,8 +103,6 @@ van der Maas, H. L. J., & Wagenmakers, E.-J. (2005). A psychometric analysis of 
 }
 ```
 
-The same reference is in [`CITATION.cff`](CITATION.cff), so GitHub's "Cite this repository" button gives the original paper.
-
 ### The positions
 
 The ACT authors took most choose-a-move positions from published problem collections, credited here as in their paper. The items coded ej are new positions written by Wagenmakers.
@@ -119,6 +117,26 @@ Predict-a-move replays the game Liss vs Hector, Politiken Cup, Copenhagen, 1996.
 ### This archive
 
 The recovery from the Wayback Machine, the FEN transcriptions, the checks and the HD redraws were done by Declan Grindrod (University of Melbourne). The HD images were drawn with [python-chess](https://python-chess.readthedocs.io/). The recall answer screen and the predict-a-move boards are reconstructions, not original ACT materials (see above).
+
+### Citing this archive
+
+If you use the recovered images, FEN transcriptions or HD redraws, please cite this archive as well as the original paper:
+
+Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN transcriptions and HD redraws* (Version 1.0) [Data set]. GitHub. https://github.com/declangrindrod/amsterdam-chess-test-archive
+
+```bibtex
+@misc{grindrod2026actarchive,
+  author       = {Grindrod, Declan},
+  title        = {Amsterdam Chess Test ({ACT}) archive: Original diagrams, {FEN} transcriptions and {HD} redraws},
+  year         = {2026},
+  version      = {1.0},
+  howpublished = {GitHub},
+  url          = {https://github.com/declangrindrod/amsterdam-chess-test-archive},
+  note         = {Data set}
+}
+```
+
+GitHub's "Cite this repository" button gives this citation, from [`CITATION.cff`](CITATION.cff), which also lists the original paper as a reference.
 
 ## Rights
 
