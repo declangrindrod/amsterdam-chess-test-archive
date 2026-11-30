@@ -24,9 +24,11 @@ references:
       - family-names: van der Maas
         given-names: Han L. J.
         affiliation: University of Amsterdam
+        website: "https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html"
       - family-names: Wagenmakers
         given-names: Eric-Jan
         affiliation: University of Amsterdam
+        website: "https://www.uva.nl/en/profile/w/a/e.m.wagenmakers/e.m.wagenmakers.html"
     title: "A psychometric analysis of chess expertise"
     journal: "The American Journal of Psychology"
     year: 2005

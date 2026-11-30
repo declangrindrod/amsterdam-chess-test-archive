@@ -1,6 +1,6 @@
 # Amsterdam Chess Test (ACT) archive
 
-> **The Amsterdam Chess Test was created by Han L. J. van der Maas and Eric-Jan Wagenmakers at the University of Amsterdam.** They designed the test and its six subtests, selected and set the items, wrote the scoring keys and drew the original diagrams. Of the 80 choose-a-move positions, 66 come from published problem books, credited in [sources](docs/sources.md#the-positions), and 14 were written by Wagenmakers. This repository preserves their materials and adds transcriptions and redraws made for this archive. If you use any of it, please cite their paper:
+> **The Amsterdam Chess Test was created by [Han L. J. van der Maas](https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html) and [Eric-Jan Wagenmakers](https://www.uva.nl/en/profile/w/a/e.m.wagenmakers/e.m.wagenmakers.html) at the University of Amsterdam.** They designed the test and its six subtests, selected and set the items, wrote the scoring keys and drew the original diagrams. Of the 80 choose-a-move positions, 66 come from published problem books, credited in [sources](docs/sources.md#the-positions), and 14 were written by Wagenmakers. This repository preserves their materials and adds transcriptions and redraws made for this archive. If you use any of it, please cite their paper:
 >
 > van der Maas, H. L. J., & Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise. *The American Journal of Psychology, 118*(1), 29–60. https://doi.org/10.2307/30039042
 
@@ -65,7 +65,7 @@ The test's web pages went offline years ago. The recovery started from the `Amst
 
 ### The test
 
-The Amsterdam Chess Test is the work of **Han L. J. van der Maas** and **Eric-Jan Wagenmakers** (University of Amsterdam). Cite their paper, given at the top of this page, whenever you use, adapt or report on this material. In BibTeX:
+The Amsterdam Chess Test is the work of **[Han L. J. van der Maas](https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html)** and **[Eric-Jan Wagenmakers](https://www.uva.nl/en/profile/w/a/e.m.wagenmakers/e.m.wagenmakers.html)** (University of Amsterdam). Cite their paper, given at the top of this page, whenever you use, adapt or report on this material. In BibTeX:
 
 ```bibtex
 @article{vandermaas2005psychometric,
