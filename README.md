@@ -373,13 +373,14 @@ Predict-a-move uses the game Eran Liss vs Jonny Hector, Politiken Cup (18th Cope
 
 ### Citing this archive
 
-The recovery, FEN transcriptions, checks and HD redraws were done by Declan Grindrod (University of Melbourne). If you use them, please cite this archive as well as the original paper:
+The recovery, FEN transcriptions, checks and HD redraws were done by Declan Grindrod (University of Melbourne, ORCID [0009-0005-4255-9800](https://orcid.org/0009-0005-4255-9800)). If you use them, please cite this archive as well as the original paper:
 
 Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN transcriptions and HD redraws* (Version 1.0) [Data set]. GitHub. https://github.com/declangrindrod/amsterdam-chess-test-archive
 
 ```bibtex
 @misc{grindrod2026actarchive,
   author       = {Grindrod, Declan},
+  orcid        = {0009-0005-4255-9800},
   title        = {Amsterdam Chess Test ({ACT}) archive: Original diagrams, {FEN} transcriptions and {HD} redraws},
   year         = {2026},
   version      = {1.0},
