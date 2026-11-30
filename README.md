@@ -57,6 +57,8 @@ docs/
   archived_site_files.txt   every file on the two archived ACT web sites
   wayback_links.md       links to the archived pages, data file and papers in the Wayback Machine
 archive/
+  original_site/         from the lost ACT page of van der Maas's UvA website: the 2004 talk (original
+                         and English translation), the authors' game file and photos of the 1998 testing
   screenshot_stopgap/    superseded screenshot crops, kept to document the recovery
 CITATION.cff
 LICENSE                  CC BY 4.0, for this archive's own work (see below)
@@ -118,4 +120,4 @@ GitHub's "Cite this repository" button gives this citation, from [`CITATION.cff`
 * the documentation (the README files and [docs/](docs));
 * the code in [scripts/](scripts).
 
-**The original test materials are not covered by this licence.** The Amsterdam Chess Test, its items, keys and scoring rules, and the original 1998 diagrams in `subtests/*/original/` belong to van der Maas and Wagenmakers. They are kept here for research use, with credit to the authors. For any other use, please contact the original authors. The choose-a-move positions themselves come from the problem books credited in [docs/sources.md](docs/sources.md#the-positions).
+**The original test materials are not covered by this licence.** The Amsterdam Chess Test, its items, keys and scoring rules, the original 1998 diagrams in `subtests/*/original/` and the materials from their website in `archive/original_site/` belong to van der Maas and Wagenmakers. They are kept here for research use, with credit to the authors. Their ACT page set these terms for the 1998 data: "Data can be freely used for non-commercial research. Refer to our paper in publications about the data." For any other use, please contact the original authors. The choose-a-move positions themselves come from the problem books credited in [docs/sources.md](docs/sources.md#the-positions).

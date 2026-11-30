@@ -10,7 +10,7 @@
 
 **Scoring.** Moves were scored 0 to 5 by the authors' judgement of quality, not only by whether they matched the game. On items 9, 10, 23, 24 and 33 another move earns as much as or more than Liss's move. 136 moves earn points; every other move, an illegal move or no move scores 0. Maximum 92: opening 19, middlegame 45, endgame 28. The key below is the original scoring list (liss.htm) and agrees exactly with the 1998 data. FENs for all 42 positions are in [data/predict_a_move_items.csv](../../data/predict_a_move_items.csv), and every scoring move is in [data/predict_a_move_scoring.csv](../../data/predict_a_move_scoring.csv).
 
-**The game.** Eran Liss vs Jonny Hector, Politiken Cup (18th Copenhagen Open), round 5, 1996, 1-0:
+**The game.** Eran Liss vs Jonny Hector, Politiken Cup (18th Copenhagen Open), round 5, 1996, 1-0. The authors' own game file, [Liss.pgn](../../archive/original_site/Liss.pgn), has exactly these moves:
 
 ```
 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 Bb7 8.c3 d5 9.exd5 Nxd5 10.d4 exd4 11.cxd4 O-O 12.Nc3 Ncb4 13.a4 bxa4 14.Rxa4 Qd6 15.Ne5 Rad8 16.Qh5 Qb6 17.Be3 c5 18.dxc5 Bxc5 19.Bxc5 Qxc5 20.Ne4 Qb6 21.Ng5 h6 22.Ngxf7 Rd6 23.Nc4 Re6 24.Rf1 Qd4 25.Ncd6 Nf4 26.Nxh6+ Kh7 27.Nhf5+ Nxh5 28.Nxd4 Rxd6 29.Rxb4 Ba8 30.Ne6 Rf6 31.Rh4 g6 32.g4 Rb6 33.Bc4 Rbxe6 34.Bxe6 Rxe6 35.gxh5 g5 36.Rg4 Kh6 37.f4 Kxh5 38.Rxg5+ Kh4 39.Rg8 Bb7 40.f5 Rf6 41.Rg6 Rf8 42.f6 1-0

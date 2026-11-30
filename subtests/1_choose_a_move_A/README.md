@@ -6,6 +6,27 @@
 
 **Task.** Each item is a chess diagram with White to move. The player drags the best move for White within 30 s; a clock under the board shows the time left. Every item was chosen so that one move is clearly better than all others. After each answer the screen shows the response time and the move registered for 2 s, then the next item. No feedback on correctness is given.
 
+### Instructions
+
+The only surviving copy of the choose-a-move instructions is on slide 10 of a 2004 talk by Han van der Maas ([original slides](../../archive/original_site/README.md)), shown beside the test screen with item A18 on it. The English is from the archive's unofficial translation.
+
+| Dutch (original) | English |
+| --- | --- |
+| In deze test moet u de beste zet voor wit vinden binnen 30 seconden | In this test you must find the best move for White within 30 seconds |
+| Er is altijd maar één beste zet | There is always only one best move |
+| Antwoord door met de muis de zet uit te voeren. Klik op het stuk, hou de muis ingeklikt en laat het los op het gewenste veld. Let op: het stuk beweegt niet mee ! | Answer by making the move with the mouse. Click on the piece, keep the mouse button held down and release it on the desired square. Note: the piece does not move along with the mouse! |
+| Pas na afloop krijgt u uw score te zien | You only see your score afterwards |
+| Uw score hangt af van uw snelheid | Your score depends on your speed |
+| U krijgt eerst 2 eenvoudige voorbeelden | You first get 2 simple examples |
+| De test bestaat uit 30 opgaven | The test consists of 30 items |
+| Let op uw tijd, u heeft maximaal 30 seconden | Watch your time, you have a maximum of 30 seconds |
+
+The slide gives 30 items and 2 examples; the item files, the data and the paper have 40 items per form, and the paper mentions 3 practice items. The slide probably shows an earlier or online version of the instructions.
+
+<img src="../../archive/original_site/slides/slide10_instructions.png" width="480" alt="Slide 10 of the 2004 talk: the instructions beside the test screen">
+
+Slide 14 of the same talk shows every move chosen on item A18 in 1998; the full figures are in [data/responses_1998/choose_a_move_choices.csv](../../data/responses_1998/choose_a_move_choices.csv).
+
 **Structure.** 40 items in three blocks: 20 tactical, 10 positional, 10 endgame, with difficulty rising within each block. Three easy practice items came first to teach the format.
 
 **Scoring.** 1 point for the solution move; 0 for any other move, an illegal move or no move within 30 s. Total 0 to 40, with subscores for tactical (items 1 to 20), positional (21 to 30) and endgame (31 to 40). A speed weighted score (CISRT) was also computed; see [scoring](../../docs/scoring.md).

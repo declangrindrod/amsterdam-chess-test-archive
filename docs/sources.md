@@ -31,6 +31,10 @@ Number of items from each source, by form and block (tactical / positional / end
 | New positions by Wagenmakers | ej | 2 / 2 / 3 | 2 / 3 / 2 | 14 |
 | **All** | | 20 / 10 / 10 | 20 / 10 / 10 | 80 |
 
+## The 2004 talk
+
+van der Maas, H. L. J. (2004, July). *Schaakpsychologie* [Talk, in Dutch, for the Amsterdam Chess Tournament]. Slides linked from the ACT page of his University of Amsterdam website; kept in [archive/original_site](../archive/original_site/README.md), with an unofficial English translation. The source of the choose-a-move instructions and the only original image of a recall screen.
+
 ## The original item files
 
 Item content, solutions and keys come from the item files on van der Maas's Chess Psychology page, as archived by the Wayback Machine. The local file names are those of Declan's saved copies. Links to the archived copies are in [wayback_links.md](wayback_links.md), and every file on the two sites is listed in [archived_site_files.txt](archived_site_files.txt).
