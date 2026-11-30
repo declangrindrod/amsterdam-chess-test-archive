@@ -35,3 +35,40 @@ references:
     start: 29
     end: 60
     doi: "10.2307/30039042"
+  - type: software
+    authors:
+      - family-names: Fox
+        given-names: Jean-Paul
+      - family-names: Klotzke
+        given-names: Konrad
+      - family-names: Klein Entink
+        given-names: Rinke
+    title: "LNIRT: LogNormal Response Time Item Response Theory Models"
+    version: "0.5.1"
+    year: 2021
+    url: "https://CRAN.R-project.org/package=LNIRT"
+    notes: "Source of the AmsterdamChess data set, the starting point for the recovery."
+  - type: article
+    authors:
+      - family-names: Fox
+        given-names: Jean-Paul
+      - family-names: Klein Entink
+        given-names: Rinke
+      - family-names: van der Linden
+        given-names: Wim J.
+    title: "Modeling of responses and response times with the package cirt"
+    journal: "Journal of Statistical Software"
+    year: 2007
+    volume: 20
+    issue: 7
+    start: 1
+    end: 14
+    doi: "10.18637/jss.v020.i07"
+  - type: software
+    authors:
+      - family-names: Fiekas
+        given-names: Niklas
+    title: "python-chess"
+    version: "1.11.2"
+    year: 2025
+    url: "https://github.com/niklasf/python-chess"
