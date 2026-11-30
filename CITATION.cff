@@ -12,8 +12,14 @@ authors:
     given-names: Declan
     affiliation: University of Melbourne
     orcid: "https://orcid.org/0009-0005-4255-9800"
+version: "v1.0.1"
+doi: "10.5281/zenodo.24689105"
 date-released: "2026-11-30"
 repository-code: "https://github.com/declangrindrod/amsterdam-chess-test-archive"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24689105"
+    description: "Zenodo archive of release v1.0.1"
 keywords:
   - Amsterdam Chess Test
   - chess expertise
