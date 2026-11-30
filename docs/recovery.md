@@ -22,8 +22,8 @@ The ACT's web pages went offline years ago, and the test's diagrams were never p
 
 ### How the 21 missing form A diagrams were found
 
-1. The saved form A page (opgainfo1.webarchive) kept none of the diagrams, only the Wayback Machine's toolbar images. The page versions zip holds page text only, and the 10 loose form A GIFs in from_Chess_site duplicate ones already in the zip.
-2. As a stopgap, the 21 missing boards were cut from Declan's full page screenshot (opgainfo1.png) at 514 × 514 px. These crops are kept in [archive/screenshot_stopgap/crops](../archive/screenshot_stopgap/crops), with the screenshot itself.
+1. The saved form A page (opgainfo.webarchive) kept none of the diagrams, only the Wayback Machine's toolbar images. The page versions zip holds page text only, and the 10 loose form A GIFs in from_Chess_site duplicate ones already in the zip.
+2. As a stopgap, the 21 missing boards were cut from Declan's full page screenshot (opgainfo.png) at 514 × 514 px. These crops are kept in [archive/screenshot_stopgap/crops](../archive/screenshot_stopgap/crops), with the screenshot itself.
 3. The Wayback Machine's normal search pages did not list the image files. Its file index (the CDX API) did: every file in the folder Chess_Psychology_files/opgainfo_files on hvandermaas.socsci.uva.nl was captured between 26 and 28 Apr 2019, including all 40 diagram GIFs.
 4. The 21 GIFs were fetched in one request from the captures of 26 Apr 2019, using the raw file form of each address (the id_ suffix after the timestamp, which returns the file without the Wayback toolbar).
 5. Each downloaded GIF was compared pixel by pixel with its screenshot crop. All 21 show the same position, with differences only at the level of resizing (1.5% to 9% of pixels, the same range as for the 19 GIFs that already survived).

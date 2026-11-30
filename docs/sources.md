@@ -36,7 +36,7 @@ Number of items from each source, by form and block (tactical / positional / end
 Item content, solutions and keys come from the item files on van der Maas's Chess Psychology page, as archived by the Wayback Machine. The local file names are those of Declan's saved copies. Links to the archived copies are in [wayback_links.md](wayback_links.md), and every file on the two sites is listed in [archived_site_files.txt](archived_site_files.txt).
 
 - Item files from van der Maas's Chess Psychology page (hvandermaas.socsci.uva.nl), archived by the Wayback Machine on 27 April 2019, saved in Desktop/Project3_Chess:
-    - opgainfo.htm (WaybackMachine/opgainfo1.html): choose-a-move A items and accuracy
+    - opgainfo.htm (WaybackMachine/opgainfo.html): choose-a-move A items and accuracy
     - form B item file (WaybackMachine/1.html): choose-a-move B items and accuracy
     - vragenspiriteng.htm (WaybackMachine/fully agree.html): motivation items and keying
     - liss.htm (WaybackMachine/LISS scoring: Move and points per move.html): predict-a-move scoring list
