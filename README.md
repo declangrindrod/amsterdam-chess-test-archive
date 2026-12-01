@@ -1,6 +1,6 @@
 # Amsterdam Chess Test (ACT) archive
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689105.svg)](https://doi.org/10.5281/zenodo.24689105)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689104.svg)](https://doi.org/10.5281/zenodo.24689104)
 
 > **The Amsterdam Chess Test was created by [Han L. J. van der Maas](https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html) and [Eric-Jan Wagenmakers](https://www.uva.nl/en/profile/w/a/e.m.wagenmakers/e.m.wagenmakers.html) at the University of Amsterdam.** They designed the test and its six subtests, selected and set the items, wrote the scoring keys and drew the original diagrams. Of the 80 choose-a-move positions, 66 come from published problem books, credited in [sources](docs/sources.md#the-positions), and 14 were written by Wagenmakers. This repository preserves their materials and adds transcriptions and redraws made for this archive. If you use any of it, please cite both their paper and this archive ([citation below](#citing-this-archive)):
 >
@@ -97,7 +97,7 @@ The problem books the positions come from, the original item files, and the soft
 
 The recovery, FEN transcriptions, checks and HD redraws were done by Declan Grindrod (University of Melbourne, ORCID [0009-0005-4255-9800](https://orcid.org/0009-0005-4255-9800)). If you use them, please cite this archive as well as the original paper:
 
-Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN transcriptions and HD redraws* (Version v1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24689105
+Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN transcriptions and HD redraws* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24689104
 
 ```bibtex
 @misc{grindrod2026actarchive,
@@ -105,10 +105,9 @@ Grindrod, D. (2026). *Amsterdam Chess Test (ACT) archive: Original diagrams, FEN
   orcid     = {0009-0005-4255-9800},
   title     = {Amsterdam Chess Test ({ACT}) archive: Original diagrams, {FEN} transcriptions and {HD} redraws},
   year      = {2026},
-  version   = {v1.0.1},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24689105},
-  url       = {https://doi.org/10.5281/zenodo.24689105},
+  doi       = {10.5281/zenodo.24689104},
+  url       = {https://doi.org/10.5281/zenodo.24689104},
   note      = {Data set}
 }
 ```

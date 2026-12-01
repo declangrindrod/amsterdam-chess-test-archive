@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: >-
   If you use this archive, please cite both this archive and the original
   paper. (1) This archive: Grindrod, D. (2026). Amsterdam Chess Test (ACT)
-  archive: Original diagrams, FEN transcriptions and HD redraws (Version
-  v1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24689105
+  archive: Original diagrams, FEN transcriptions and HD redraws [Data
+  set]. Zenodo. https://doi.org/10.5281/zenodo.24689104
   (2) The original paper, by the creators of the Amsterdam Chess Test:
   van der Maas, H. L. J., & Wagenmakers, E.-J. (2005). A psychometric
   analysis of chess expertise. The American Journal of Psychology,
@@ -17,13 +17,16 @@ authors:
     affiliation: University of Melbourne
     orcid: "https://orcid.org/0009-0005-4255-9800"
 version: "v1.0.1"
-doi: "10.5281/zenodo.24689105"
+doi: "10.5281/zenodo.24689104"
 date-released: "2026-11-30"
 repository-code: "https://github.com/declangrindrod/amsterdam-chess-test-archive"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.24689104"
+    description: "Zenodo concept DOI, always resolving to the latest version (cite this)"
+  - type: doi
     value: "10.5281/zenodo.24689105"
-    description: "Zenodo archive of release v1.0.1"
+    description: "Zenodo archive of release v1.0.1 only"
 keywords:
   - Amsterdam Chess Test
   - chess expertise
