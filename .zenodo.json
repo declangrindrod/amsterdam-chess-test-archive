@@ -1,0 +1,31 @@
+{
+  "upload_type": "dataset",
+  "title": "Amsterdam Chess Test (ACT) archive: Original items, answer keys, FEN transcriptions and HD diagram redraws",
+  "creators": [
+    {
+      "name": "Grindrod, Declan",
+      "affiliation": "University of Melbourne",
+      "orcid": "0009-0005-4255-9800"
+    }
+  ],
+  "description": "<p>This archive preserves the original Amsterdam Chess Test (ACT), created by Han L. J. van der Maas and Eric-Jan Wagenmakers at the University of Amsterdam and given to 259 players at the 1998 Dutch open championship in Dieren. The ACT is a computer test of chess skill with six subtests, taking about one hour.</p><p><strong>Contents</strong></p><ul><li>Every item, answer key and scoring rule for all six subtests</li><li>The original 1998 diagrams for all 98 board positions</li><li>High definition (HD) redraws of every position</li><li>FEN transcriptions and machine-readable versions of all items and keys</li><li>A summary of every answer given in 1998</li><li>Scripts that check the data against the keys and draw the boards</li><li>The slides and photos from the authors' original ACT web page at the University of Amsterdam, now offline</li></ul><p><strong>Subtests</strong></p><ol><li>Choose-a-move A: 40 positions (tactical, positional, endgame), with solutions</li><li>Motivation questionnaire: 30 statements across three traits, with subscale keying (Dutch and English)</li><li>Predict-a-move: 42 positions from one grandmaster game, with a 0 to 5 point scoring list</li><li>Verbal knowledge: 18 multiple choice questions, with answer key (Dutch and English)</li><li>Recall: 18 positions, with answers</li><li>Choose-a-move B: 40 positions, with solutions</li></ol><p>Item content, solutions and keys come from the authors' original item files, recovered from the Wayback Machine. Every key was checked against the 1998 data file and they match exactly.</p><p><strong>Credit and rights.</strong> The test, its items, keys, scoring rules and original diagrams are the work of van der Maas and Wagenmakers. They are kept here for non-commercial research use with credit to the authors. The original materials are not covered by this record's CC BY 4.0 licence. That licence applies only to the transcriptions, HD redraws, documentation and scripts made for this archive. This archive is not affiliated with or endorsed by the original authors.</p><p><strong>Please cite both:</strong><br>van der Maas, H. L. J., &amp; Wagenmakers, E.-J. (2005). A psychometric analysis of chess expertise. <em>The American Journal of Psychology, 118</em>(1), 29&ndash;60. <a href=\"https://doi.org/10.2307/30039042\">https://doi.org/10.2307/30039042</a></p><p>and this archive, using the concept DOI: <a href=\"https://doi.org/10.5281/zenodo.24689104\">https://doi.org/10.5281/zenodo.24689104</a></p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Amsterdam Chess Test",
+    "chess expertise",
+    "psychometrics",
+    "chess",
+    "expertise",
+    "test items",
+    "FEN"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.2307/30039042",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
