@@ -27,7 +27,7 @@ The order was chosen to mix test formats, because pilot testing showed that choo
 | 5 | [Recall](subtests/5_recall/README.md) | 18 | 10 s view, 2 s blank, 10 s answer | Pick the piece that stood on a marked square | 1 = correct, 0 = wrong | 18 original boards + HD, answers |
 | 6 | [Choose-a-move B](subtests/6_choose_a_move_B/README.md) | 40 (20 tactical, 10 positional, 10 endgame) | 30 s | Drag the best move for White | 1 = best move, 0 = any other | 40 original boards + HD, solutions |
 
-**Where the details come from.** Procedures and timings are from the published paper. Item content, solutions and keys are from the item files on van der Maas's Chess Psychology page, archived by the Wayback Machine in 2019. Every key was checked against the 1998 data file (opennkweb.sav), and they agree exactly. The paper's text says the verbal test had 15 questions; the item files, the data and the paper's own table all show 18. The item files are listed in [sources](docs/sources.md#the-original-item-files).
+**Where the details come from.** Procedures and timings are from the published paper. Item content, solutions and keys are from the item files on van der Maas's Chess Psychology page, archived by the Wayback Machine in 2019. Every key was checked against the 1998 data file (opennkweb.sav), and they agree exactly. In December 2026 the authors supplied their own copy of the ACT web site, and its item pages and all 160 choose-a-move diagrams match the recovered ones exactly ([details](archive/original_site/README.md#the-authors-copy-december-2026)). The paper's text says the verbal test had 15 questions; the item files, the data and the paper's own table all show 18. The item files are listed in [sources](docs/sources.md#the-original-item-files).
 
 | Original (1998) | HD redraw |
 | --- | --- |
@@ -60,7 +60,8 @@ docs/
   wayback_links.md       links to the archived pages, data file and papers in the Wayback Machine
 archive/
   original_site/         from the lost ACT page of van der Maas's UvA website: the 2004 talk (original
-                         and English translation), the authors' game file and photos of the 1998 testing
+                         and English translation), the authors' game file, photos of the 1998 testing,
+                         the paper's author note and the 2004 online test file (problems.dat)
   screenshot_stopgap/    superseded screenshot crops, kept to document the recovery
 CITATION.cff
 LICENSE                  CC BY 4.0, for this archive's own work (see below)
@@ -76,7 +77,7 @@ The test's web pages went offline years ago. The recovery started from the `Amst
 
 ### The test
 
-The Amsterdam Chess Test is the work of **[Han L. J. van der Maas](https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html)** and **[Eric-Jan Wagenmakers](https://www.uva.nl/en/profile/w/a/e.m.wagenmakers/e.m.wagenmakers.html)** (University of Amsterdam). Cite their paper, given at the top of this page, whenever you use, adapt or report on this material. In BibTeX:
+The Amsterdam Chess Test is the work of **[Han L. J. van der Maas](https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html)** and **[Eric-Jan Wagenmakers](https://www.uva.nl/en/profile/w/a/e.m.wagenmakers/e.m.wagenmakers.html)** (University of Amsterdam). Others helped build it: according to the paper's author note, Harry Vorst constructed the motivation questionnaire, Sandra de Blécourt and Jaap Kamminga helped construct the tests and collect the data, and IM Karel van der Weide and GM Dimitri Reinderman checked the items (full text in [archive/original_site](archive/original_site/README.md#the-author-note)). Cite their paper, given at the top of this page, whenever you use, adapt or report on this material. In BibTeX:
 
 ```bibtex
 @article{vandermaas2005psychometric,

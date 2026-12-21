@@ -2,7 +2,7 @@
 
 *Part of the [Amsterdam Chess Test archive](../../README.md).*
 
-Everything in this folder comes from one page: the Amsterdam Chess Test page on Han van der Maas's University of Amsterdam website (`users.fmg.uva.nl/hvandermaas/chesshtml/act.htm`). The page is no longer online and survives only in the Wayback Machine ([archived copy](https://web.archive.org/web/2009/http://users.fmg.uva.nl/hvandermaas/chesshtml/act.htm)). It linked to the 2004 talk, the game file and the photos kept here, alongside the item files, the 1998 data and the papers (see [docs/archived_site_files.txt](../../docs/archived_site_files.txt)).
+Everything in this folder comes from one page: the Amsterdam Chess Test page on Han van der Maas's University of Amsterdam website (`users.fmg.uva.nl/hvandermaas/chesshtml/act.htm`). The page is no longer online and survives only in the Wayback Machine ([archived copy](https://web.archive.org/web/2009/http://users.fmg.uva.nl/hvandermaas/chesshtml/act.htm)). It linked to the 2004 talk, the game file and the photos kept here, alongside the item files, the 1998 data and the papers (see [docs/archived_site_files.txt](../../docs/archived_site_files.txt)). Two files here, the author note and the 2004 online test file, come instead from a copy of the site that the authors supplied in December 2026 (see [below](#the-authors-copy-december-2026)).
 
 The original slides, game file and photos are the work of Han L. J. van der Maas and Eric-Jan Wagenmakers and are not covered by this repository's licence; see [licence and rights](../../README.md#licence-and-rights). The English translation of the slides was prepared for this archive.
 
@@ -14,6 +14,8 @@ The original slides, game file and photos are the work of Han L. J. van der Maas
 | [slides/](slides) | Three slides as images: the test instructions (slide 10), the recall screen (slide 12) and the results for one item (slide 14) |
 | [Liss.pgn](Liss.pgn) | The authors' own file of the predict-a-move game, Liss vs Hector, Copenhagen 1996. Its moves match the game used in this archive exactly. |
 | [photos/](photos) | Five photos of the testing at the 1998 Dutch open championship in Dieren |
+| [authornote.htm](authornote.htm) | The author note of the 2005 paper, as linked from the page: the authors' acknowledgements (see [below](#the-author-note)) |
+| [online_test_2004/](online_test_2004/README.md) | `problems.dat`, the problem file of the "chess test (under construction)" linked from the page: a 2004 multiple choice online version built from 30 ACT tactical items |
 
 ## The slides
 
@@ -46,11 +48,31 @@ The talk introduces chess psychology, then presents the ACT and its results. It 
 
 ## The photos
 
-The photos show the test stations, marked "de UvA Schaaktest", among the tournament tables at Dieren in 1998, and the playing hall. `act_page_photo.jpg` appeared on the ACT page itself (with a smaller copy, not kept here); `chess1.jpg` to `chess5.jpg` were linked from it as photos 1 to 4.
+The photos show the test stations, marked "de UvA Schaaktest", among the tournament tables at Dieren in 1998, and the playing hall. `act_page_photo.jpg` appeared on the ACT page itself (with a smaller copy, not kept here); `chess1.jpg`, `chess3.jpg`, `chess4.jpg` and `chess5.jpg` were linked from it as photos 1 to 4.
 
 | | |
 | --- | --- |
 | ![Test stations under the sign "de UvA Schaaktest"](photos/act_page_photo.jpg) | ![The playing hall in Dieren](photos/chess3.jpg) |
+
+## The author note
+
+The page linked to an author note, the acknowledgements of van der Maas and Wagenmakers (2005). It is kept here as [authornote.htm](authornote.htm). It credits the people behind the test:
+
+* **Harry Vorst** constructed the motivation questionnaire.
+* **Sandra de Blécourt** and **Jaap Kamminga** helped construct the tests and collect the data.
+* **Karel van der Weide** (International Master) and **Dimitri Reinderman** (Grandmaster) checked the test items and suggested improvements.
+* **Conor Dolan** assisted with the LISREL analysis and **Willemijn Roorda** with the response time analysis.
+* The authors also thank the organising committee of the 1998 open Dutch chess championship in Dieren, the Royal Dutch Chess Federation (KNSB) as represented by Patrick Razenberg, and Neil Charness, Anders Ericsson and Fernand Gobet for comments on a draft of the paper.
+
+## The authors' copy (December 2026)
+
+In December 2026 Han van der Maas sent Declan Grindrod a copy of the folder behind the ACT page (`chesshtml`, with file dates from 2002 to 2010). It is the same site that the Wayback Machine archived, and it confirms the recovery:
+
+* All 160 choose-a-move diagrams (forms A and B) and the composite recall figure are byte for byte identical to the images in `subtests/*/original/`.
+* The item pages (choose-a-move A and B, motivation and verbal knowledge in English and Dutch, recall, predict-a-move scoring), the game file and the photos match the copies already recovered. Its `chess2.jpg`, not linked from the page, is the same file as `act_page_photo.jpg`.
+* Two files were not in the Wayback Machine's captures and are added from it: the author note and `problems.dat`.
+
+The copy does not contain the 1998 data file, the 2004 slides, the papers, the ACT program itself, the three practice items of the 1998 test or a picture of the recall answer screen.
 
 ## Terms of use set by the authors
 

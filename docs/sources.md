@@ -48,6 +48,14 @@ Item content, solutions and keys come from the item files on van der Maas's Ches
     - recall.htm (WaybackMachine/recall.htm): recall order, probe squares and answers
 - 1998 ACT data, opennkweb.sav (259 players), used to check every key and to recover subscales and the CISRT rule.
 
+## The authors' copy of the web site
+
+In December 2026 Han van der Maas supplied a copy of the folder behind the ACT page (`users.fmg.uva.nl/hvandermaas/chesshtml/`, file dates 2002 to 2010). Its item pages and diagrams match those recovered from the Wayback Machine. The author note and the 2004 online test file (`problems.dat`) come only from this copy; see [archive/original_site](../archive/original_site/README.md#the-authors-copy-december-2026).
+
+The 2004 online test is not the ACT-II, the later adaptive version of the test described in:
+
+Maris, G., & van der Maas, H. (2012). Speed-accuracy response models: Scoring rules based on response time and accuracy. *Psychometrika, 77*(4), 615–633. https://doi.org/10.1007/s11336-012-9288-y
+
 ## Software and data used
 
 **LNIRT.** Its `AmsterdamChess` data set, which redistributes the 1998 choose-a-move A data of van der Maas and Wagenmakers, was the starting point for the recovery. The package has no citation file of its own; its description asks users to cite the paper on its predecessor, cirt. Cite both:
